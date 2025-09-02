@@ -16,7 +16,7 @@ import java.util.List;
 public class Movie {
     @Id
     private Object id;
-    private String imdbid;
+    private String imdbId;
     private String title;
     private String releaseDate;
     private String trailerLink;
